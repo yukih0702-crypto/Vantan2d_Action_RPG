@@ -1,16 +1,18 @@
 using UnityEngine;
 
-public class Player : MonoBehaviour
+namespace Vantan2d.ActionRPG
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public class Player : MonoBehaviour
     {
-        
-    }
+        void Start()
+        {
 
-    // Update is called once per frame
-    void Update()
-    {
-        
+        }
+
+        void Update()
+        {
+
+        }
+
     }
 }
